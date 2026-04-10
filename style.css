@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #f0f2f5;
+}
+
+main {
+    width: 400px;
+    background-color: white;
+    -o-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    border-radius: 10px;
+    margin: 50px auto;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    padding: 10px;
+    font-size: larger;
+}
+
+/* input css */
+
+.input {
+    width: 100%;
+    margin: 10px 0;
+}
+
+#input {
+    width: 80%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.add {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    -o-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.add:hover {
+    background-color: white;
+    color: #4CAF50;
+    border: 1px solid #4CAF50;
+    box-shadow: 0 0 10px rgba(76, 175, 80, 0.5);
+    -o-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    border-radius: 10px;
+    -o-transition: 1s;
+    -webkit-transition: 1s;
+    -moz-transition: 1s;
+    -ms-transition: 1s;
+    transition: 1s;
+}
+
+/* task list here */
+
+.task {
+    width: 100%;
+    background: #ccc;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    margin: 10px 0;
+    padding: 5px 0;
+    box-shadow: 6px 5px 10px rgba(0, 0, 0, 0.5);
+    justify-content: space-around;
+}
+
+.task-label {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task input:checked + .task-label {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.delete-btn {
+    width: 40px;
+    background: none;
+    border: none;
+    color: red;
+    font-size: 21px;
+    cursor: pointer;
+}
+
+/* filter css */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+  gap: 5px;
+  background: #eee;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.filter-btn {
+    border: none;
+  /* border-top: none;
+  border-bottom: none;
+  border-right: 1px solid black;
+  border-left: 1px solid black; */
+  padding: 8px 16px;
+  border-radius: 8px;
+  background-color: #eee;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.filter-btn:hover {
+  background-color: #ddd;
+}
+
+/* الزر اللي متفعل */
+.filter-btn.active {
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Dark Mode */
+
+.dark-mode {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dark-btn {
+    background-color: #333;
+    color: white;
+    width: 150px;
+    height: 40px;
+    -o-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    border-radius: 5px;
+}
+
+.dark-btn:hover {
+    background-color: #ccc;
+    color: #333;
+    border: 1px solid #333;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(51, 51, 51, 0.5);
+    -o-border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    border-radius: 10px;
+    -o-transition: 1s;
+    -webkit-transition: 1s;
+    -moz-transition: 1s;
+    -ms-transition: 1s;
+    transition: 1s;
+}
+
+body.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark main {
+  background: #2c2c2c;
+}
+
+body.dark .task {
+  background: #444;
+}
+
+body.dark input {
+  background: #333;
+  color: white;
+  border: none;
+}
+
+/* body.dark button {
+  background: #555;
+  color: white;
+} */

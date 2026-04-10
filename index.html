@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>To-Do List</title>
+</head>
+<body>
+
+<main>
+  <h2>📝 My Tasks</h2>
+  <hr>
+
+  <div class="input">
+    <input type="text" placeholder="Write your task here..." id="input">
+    <button class="add" id="add-btn">Add</button>
+  </div>
+
+  <hr>
+
+  <div class="tasks" id="tasks-div"></div>
+
+  <hr>
+
+  <div class="filters">
+    <button onclick="setFilter('all')" id="allBtn" class="filter-btn active">All</button>
+    <button onclick="setFilter('completed')" id="completedBtn" class="filter-btn">Completed</button>
+    <button onclick="setFilter('active')" id="activeBtn" class="filter-btn">Active</button>
+  </div>
+
+  <hr>
+
+  <div class="dark-mode">
+    <button class="dark-btn" id="dark-btn">🌙 Dark Mode</button>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
